@@ -7,7 +7,6 @@ EcoGuardian AI is an Artificial Intelligence-based environmental monitoring syst
 
 The project aims to transform traditional reactive forest monitoring into a proactive conservation system by enabling early detection, prediction, and intelligent recommendations.
 
----
 
 ## 🚨 Problem Statement
 
@@ -15,7 +14,6 @@ Forest loss, illegal deforestation, biodiversity degradation, and environmental 
 
 As a result, authorities face challenges in taking timely preventive actions. Therefore, there is a need for an AI-powered intelligent forest monitoring system that can detect forest degradation, predict potential risks, and provide real-time decision support for effective forest conservation and biodiversity protection.
 
----
 
 ## 🎯 Objectives
 
@@ -25,8 +23,6 @@ As a result, authorities face challenges in taking timely preventive actions. Th
 - Predict future forest loss using AI models.
 - Generate intelligent alerts and recommendations.
 - Support sustainable forest management and biodiversity conservation.
-
----
 
 ## ✨ Key Features
 
@@ -50,8 +46,6 @@ Provides intelligent recommendations and automated alerts.
 
 ### 📊 Interactive Dashboard
 Displays monitoring results using maps and visual analytics.
-
----
 
 ## 🛠️ Technologies Used
 
@@ -89,8 +83,6 @@ Displays monitoring results using maps and visual analytics.
 - ISRO Satellite Data
 - Global Forest Watch
 
----
-
 ## 🏗️ System Architecture
 
 Satellite Data
@@ -109,8 +101,6 @@ Agentic AI Recommendation Engine
 ↓
 Dashboard & Real-Time Alerts
 
----
-
 ## 🔄 Workflow
 
 1. Collect satellite imagery.
@@ -121,8 +111,6 @@ Dashboard & Real-Time Alerts
 6. Generate alerts and recommendations.
 7. Visualize results on the dashboard.
 
----
-
 ## 🤖 Role of Agentic AI
 
 - Autonomous forest monitoring.
@@ -132,8 +120,6 @@ Dashboard & Real-Time Alerts
 - Automated alert generation.
 - Conservation strategy recommendations.
 
----
-
 ## 🎯 SDG Alignment
 
 ### United Nations Sustainable Development Goal (SDG 15)
@@ -142,8 +128,6 @@ Dashboard & Real-Time Alerts
 
 EcoGuardian AI supports sustainable forest management, biodiversity conservation, and environmental protection through intelligent monitoring and predictive analytics.
 
----
-
 ## 📊 Expected Outcomes
 
 - Early detection of forest threats.
@@ -151,8 +135,6 @@ EcoGuardian AI supports sustainable forest management, biodiversity conservation
 - Improved biodiversity protection.
 - Faster decision-making for authorities.
 - Better forest conservation planning.
-
----
 
 ## 🚀 Future Scope
 
@@ -165,7 +147,6 @@ EcoGuardian AI supports sustainable forest management, biodiversity conservation
 - Large-scale cloud deployment.
 - Advanced autonomous Agentic AI.
 
----
 
 ## 👨‍💻 Team Members
 
@@ -178,8 +159,6 @@ EcoGuardian AI supports sustainable forest management, biodiversity conservation
 ### Madhumitha S
 **System Developer & Integration Lead**
 
----
-
 ## 📚 References
 
 - NASA Earth Observation
@@ -188,12 +167,9 @@ EcoGuardian AI supports sustainable forest management, biodiversity conservation
 - Food and Agriculture Organization (FAO)
 - IEEE Xplore Digital Library
 
----
-
 ## 🌱 Conclusion
 
 EcoGuardian AI provides an intelligent and scalable solution for forest conservation by integrating Artificial Intelligence, satellite imagery, predictive analytics, and Agentic AI. The system enables proactive environmental protection through real-time monitoring, early warning systems, and data-driven decision-making.
 
----
 
 ### "Protecting Forests Today for a Greener Tomorrow 🌍🌳"
